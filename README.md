@@ -1,11 +1,4 @@
-## Laíssa Neves 👋
 
-**Desenvolvedora Full-stack · Front-end (React, Next.js, React Native)**
-
-Construo produtos digitais de ponta a ponta, do app mobile ao painel administrativo e à API que sustenta os dois.
-Nos últimos anos trabalhei com monitoramento de mídia e BI, varejo, fintech e contabilidade, em times com QA, design, PO e Tech Lead.
-
-Meu foco é **front-end em React e React Native**, com back-end em **Node.js e .NET (CQRS, Clean Architecture)** e, mais recentemente, **IA aplicada a produto**: integração de modelos LLM, agentes de IA e automação de workflows.
 
 > A maior parte do que eu escrevo vive em repositórios privados de empresa.
 
@@ -43,15 +36,6 @@ Meu foco é **front-end em React e React Native**, com back-end em **Node.js e .
 
 ###
 
-### No que eu tenho trabalhado
-
-- **Aplicações multi-idioma e multi-empresa** (white-label) em Next.js, com dashboards de BI embutidos e geração de relatórios em PDF e Excel
-- **Apps mobile em React Native** — pagamentos por PIX e boleto, push notifications, login por biometria
-- **Desktop offline-first** em Electron, com banco local e sincronização em tempo real
-- **Integrações reguladas** — NFC-e com assinatura digital de XML, bureaus de crédito, gateways de pagamento
-- **IA em produção** — chat assistido por LLM, agentes para moderação de conteúdo e automação de workflows
-
-###
 
 <br clear="both">
 
