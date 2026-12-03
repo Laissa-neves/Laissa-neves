@@ -1,7 +1,5 @@
 
 
-> A maior parte do que eu escrevo vive em repositórios privados de empresa.
-
 ###
 
 <div align="left">
